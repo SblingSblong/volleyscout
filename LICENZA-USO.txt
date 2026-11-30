@@ -1,0 +1,21 @@
+VOLLEYSCOUT - CONDIZIONI D'USO
+
+Copyright (c) 2026 Baga. Tutti i diritti riservati.
+
+1. Concessione. L'autore concede a chi scarica VolleyScout da questo repository una licenza
+   personale, gratuita, non esclusiva e non trasferibile per installare e usare l'applicazione
+   su propri dispositivi.
+
+2. Divieti. Senza autorizzazione scritta dell'autore è vietato:
+   - modificare l'applicazione o creare opere derivate;
+   - copiarla o ridistribuirla (anche gratuitamente) in luoghi diversi da questo repository
+     ufficiale; per far conoscere l'app condividere il link a questa pagina;
+   - venderla, noleggiarla o usarla come parte di un servizio a pagamento;
+   - rimuovere o alterare le indicazioni di autore e copyright;
+   - presentarla come opera propria o con un altro nome;
+   - decompilarla o estrarne il codice, salvo quanto la legge consente inderogabilmente.
+
+3. Nessuna garanzia. L'app è fornita "così com'è". L'autore non risponde di eventuali perdite
+   di dati: fai backup regolari.
+
+4. Durata. La licenza termina automaticamente se violi queste condizioni.
