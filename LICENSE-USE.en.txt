@@ -1,0 +1,21 @@
+VOLLEYSCOUT - TERMS OF USE
+
+Copyright (c) 2026 Baga. All rights reserved.
+
+1. Grant. The author grants anyone who downloads VolleyScout from this repository a personal,
+   free, non-exclusive and non-transferable license to install and use the application on
+   their own devices.
+
+2. Prohibitions. Without the author's written permission it is forbidden to:
+   - modify the application or create derivative works;
+   - copy or redistribute it (even for free) anywhere other than this official repository;
+     to make the app known, share the link to this page;
+   - sell it, rent it, or use it as part of a paid service;
+   - remove or alter the author and copyright notices;
+   - present it as your own work or under another name;
+   - decompile it or extract its code, except as mandatory law permits.
+
+3. No warranty. The app is provided "as is". The author is not liable for any data loss:
+   make regular backups.
+
+4. Term. The license terminates automatically if you violate these conditions.
