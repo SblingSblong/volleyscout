@@ -74,9 +74,9 @@ Nella pagina che si apre, in fondo, sotto **Assets**, scegli il file giusto:
 
 Non sai che Mac hai? Menu  → *Informazioni su questo Mac*: se c'è scritto "Chip Apple…" scegli **arm64**, se c'è scritto "Intel" scegli **x64**.
 
-### Prima apertura
+### ‼️Prima apertura‼️
 
-L'app non è firmata con un certificato a pagamento, quindi il computer mostra un avviso la prima volta.
+### L'app non è firmata con un certificato a pagamento, quindi il computer mostra un avviso la prima volta, ecco come fare per avviare l'app
 
 - **Windows**: se compare "Windows ha protetto il PC", clicca *Ulteriori informazioni* → *Esegui comunque*.
 - **Mac**: apri il `.dmg` e trascina VolleyScout in *Applicazioni*. Se viene bloccata: *Impostazioni di Sistema → Privacy e sicurezza →* scorri in basso *→ Apri comunque*. Se dice "app danneggiata", apri il Terminale e scrivi: `xattr -cr /Applications/VolleyScout.app`
